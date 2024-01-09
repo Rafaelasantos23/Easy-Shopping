@@ -1,0 +1,35 @@
+/*displey flex alinha tudo na vertical por padrao*/
+
+
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+}
+
+.conteiner{ 
+    margin: 10px;
+    border:  1px solid #070807;
+    display: flex; 
+    height: 700px;
+    justify-content: space-between;
+    align-items: center;
+   
+
+}
+
+.block{
+  
+    background-color: rgb(13, 237, 21);
+    border:  5px solid #447843;
+    color:black;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px;
+    height: 100px;
+    flex-grow: 1;
+}
